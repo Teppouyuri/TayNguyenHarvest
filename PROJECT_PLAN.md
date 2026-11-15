@@ -175,7 +175,7 @@ Document the order, payment, reservation, and fulfillment state transitions and 
 - [x] Complete README with setup, environment-variable guide, database initialization, Auth/Storage configuration, and local run commands.
 - [x] Document demo mode, simulator behavior, sandbox integration status, and remaining credential-dependent steps.
 - [x] Deliver test results and a short class presentation/demo script.
-- [ ] Explain how to run the project and summarize remaining setup. Do not push or deploy.
+- [x] Document how to run the project and remaining setup in README/environment/email guides; no push or deployment.
 
 ## Acceptance criteria
 

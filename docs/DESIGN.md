@@ -1,0 +1,10 @@
+# Design decisions
+
+- Forest #204b37, cream #faf8f1, earth #815b3c, pale leaf #edf0e4, dark leaf #173b2c.
+- Be Vietnam Pro throughout the entire interface, including headings, navigation, forms and wordmark. Self-hosted 400/500/600/700 weights from @fontsource/be-vietnam-pro with Vietnamese/Latin Unicode subsets; no remote font service. The family is distributed under SIL Open Font License 1.1 (see docs/BE-VIETNAM-PRO-OFL.txt).
+- Full-width harvest photograph with left-aligned copy, compact navigation, quiet product grid, and a narrative farmer section. The original mountain/leaf/coffee SVG is the brand identifier.
+- The cream/green palette follows the requested direction. To keep it specific to agriculture, the hero depicts an actual harvest activity, category navigation names real crops, and traceability is a product-level interaction rather than a decorative claim.
+- One restrained image reveal and user-triggered hover/confirmation motion. Reduced motion removes transitions and animations. No video playback or borrowed animation code.
+- Reference sites plusmoments.vn and congnguyen.com.vn were requested and attempted via web tools; both were inaccessible during implementation. No assets or branding copied. A full reference review remains unverified.
+- Reviewed yihui-dev/awesome-opus5-5-videos README and MIT license: https://github.com/yihui-dev/awesome-opus5-5-videos and https://github.com/yihui-dev/awesome-opus5-5-videos/blob/main/LICENSE . The collection presents motion and creative-coding examples. We use only the general idea of a deliberate reveal; all CSS is original. No external video, code, prompt, or linked asset incorporated. Repository licensing does not imply that third-party linked videos are reusable.
+- Asset sources, creator credits, license links, and resized download URLs: ASSETS.json. Stock images are illustrations, each catalog product uses a distinct photograph. Fictional farmers use typographic marks rather than invented photographic portraits. No certification claims.
