@@ -4,6 +4,19 @@ Vietnamese-first agricultural e-commerce class project. Next.js App Router, Type
 
 **Class demonstration only. Never enable live payments.** Prices, farmers and seasonal stories are fictional. Stock photos are illustrative, not evidence of cultivar, farm, certification, or actual inventory. No organic certification or farmer payout system is claimed.
 
+## Run on another computer
+
+Install Git, Node 22.13+ and Docker Desktop, then follow [the copy-and-run handoff guide](docs/OTHER_COMPUTER.md):
+
+```sh
+git clone --branch feat/tay-nguyen-harvest https://github.com/nhoangkhuong/khuong-test.git
+cd khuong-test
+npm run setup:local
+npm run dev
+```
+
+For a storefront-only simulator without Docker, use `npm run setup:demo` instead. Setup captures local keys privately, applies pending migrations without resetting data, and preserves existing hosted configuration. Run `npm run jobs:local` in another terminal for local expiry/email queue scheduling. Each computer has independent database contents unless you deliberately configure one shared Supabase development project.
+
 ## Run locally
 
 Use **Node.js 22.13+** (Node 22 LTS recommended) and npm. The lockfile pins tested dependency versions.

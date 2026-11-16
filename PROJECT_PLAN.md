@@ -203,3 +203,7 @@ Document the order, payment, reservation, and fulfillment state transitions and 
 The local simulator app, migration/seed files, protected connected-mode workflows, QR pages, distinct product images, Be Vietnam Pro typography, setup guide, test report and class script are implemented. Type/lint/build, unit checks, real PostgreSQL concurrency/RLS checks and the local HTTP checkout flow passed. See `docs/TEST_RESULTS.md` for exact results and limits.
 
 Supabase Auth email/confirmation/reset, PostgREST and Storage HTTP flows, privileged browser sessions, VNPAY sandbox interoperability and external expiry scheduling remain credential-dependent and are not claimed verified. The simulator is ephemeral and is not the gateway or durable PostgreSQL integration. Final mobile/accessibility/print review is still open. All work remains local; no push or deployment.
+
+## Authorized GitHub and collaborator handoff
+
+The user subsequently authorized pushing the implementation branch. Added portable `setup:demo` / `setup:local` scripts, local scheduled-job worker, pinned Supabase CLI and a collaborator/database guide. GitHub receives code, migrations and seed only; environment files, local credentials, logs and database contents remain excluded. Each local setup has independent Auth users, inventory and orders unless a shared Supabase development project is separately configured.

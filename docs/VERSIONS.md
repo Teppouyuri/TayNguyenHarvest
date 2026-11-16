@@ -13,3 +13,5 @@ Checked against official documentation during implementation on 2026-11-15. Exac
 `npm audit` initially found a moderate lint-only transitive minimatch advisory. A scoped override updates the `@typescript-eslint/typescript-estree` minimatch dependency to patched 11.x; lint and build are rechecked afterward. The final audit result is recorded in TEST_RESULTS.md.
 
 VNPAY integration source was requested at https://sandbox.vnpayment.vn/apis/docs/thanh-toan-pay/pay.html but the documentation request timed out. The implemented sandbox signing and IPN flow must still be checked against the merchant's current official sandbox specification and exercised with valid sandbox credentials before calling it a functioning gateway connection.
+
+- Portable setup pins Supabase CLI **3.1.0** in devDependencies. Local config uses `[local_smtp]` and `auth.email.enabled`, as required by current v3 documentation: https://supabase.com/docs/guides/local-development/cli/migrating-to-v3 . CLI version/help and config parsing were checked; the full local Supabase stack has not been launched during this handoff change.
