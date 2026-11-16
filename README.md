@@ -4,12 +4,14 @@ Vietnamese-first agricultural e-commerce class project. Next.js App Router, Type
 
 **Class demonstration only. Never enable live payments.** Prices, farmers and seasonal stories are fictional. Stock photos are illustrative, not evidence of cultivar, farm, certification, or actual inventory. No organic certification or farmer payout system is claimed.
 
+For a complete manual guide requiring no AI, open [START_HERE.md](START_HERE.md). All 13 photos and the SVG logo are included in the repository and handoff ZIP.
+
 ## Run on another computer
 
 Install Git, Node 22.13+ and Docker Desktop, then follow [the copy-and-run handoff guide](docs/OTHER_COMPUTER.md):
 
 ```sh
-git clone --branch feat/tay-nguyen-harvest https://github.com/nhoangkhuong/khuong-test.git
+git clone --branch feat/tay-nguyen-harvest https://github.com/Teppouyuri/TayNguyenHarvest.git khuong-test
 cd khuong-test
 npm run setup:local
 npm run dev

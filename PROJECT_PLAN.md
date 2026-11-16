@@ -2,7 +2,7 @@
 
 ## Objective and scope
 
-Build a polished Vietnamese-first agricultural e-commerce demo using Next.js App Router, TypeScript, Tailwind CSS, and Supabase PostgreSQL, Auth, and Storage. The repository is https://github.com/nhoangkhuong/khuong-test.
+Build a polished Vietnamese-first agricultural e-commerce demo using Next.js App Router, TypeScript, Tailwind CSS, and Supabase PostgreSQL, Auth, and Storage. The repository is https://github.com/Teppouyuri/TayNguyenHarvest.
 
 This is a class demonstration with fictional farmers and illustrative stock photography, centrally operated checkout, COD, and sandbox-only online payments. No live payments or farmer payouts are in scope. Do not present mocked behavior or unverified integrations as working integrations.
 

@@ -1,5 +1,7 @@
 # Run Tây Nguyên Harvest on another computer
 
+For the provided ZIP and detailed manual troubleshooting, start with [START_HERE.md](../START_HERE.md). Extract it completely, open a terminal in `khuong-test` (the folder containing `package.json`), and skip the Git clone command below. Git is only required for the clone/update method. All 13 photographs and the SVG logo are bundled locally; no image download step is required.
+
 ## What the other person installs
 
 - Git.
@@ -11,7 +13,7 @@ The commands below work in macOS/Linux terminals and Windows PowerShell with Git
 ## Copy these commands: full local database mode
 
 ```sh
-git clone --branch feat/tay-nguyen-harvest https://github.com/nhoangkhuong/khuong-test.git
+git clone --branch feat/tay-nguyen-harvest https://github.com/Teppouyuri/TayNguyenHarvest.git khuong-test
 cd khuong-test
 npm run setup:local
 npm run dev
