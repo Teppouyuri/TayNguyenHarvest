@@ -31,6 +31,9 @@ export function Header() {
             <Link href="/cau-chuyen" onClick={() => setOpen(false)}>
               Chuyện mùa vụ
             </Link>
+            <Link href="/viet-nam" onClick={() => setOpen(false)}>
+              Việt Nam
+            </Link>
             <Link href="/don-hang" onClick={() => setOpen(false)}>
               Đơn hàng
             </Link>
@@ -83,6 +86,7 @@ export function Footer() {
           <h3>Ghé thăm</h3>
           <Link href="/#san-pham">Nông sản theo mùa</Link>
           <Link href="/nha-vuon">Những người làm vườn</Link>
+          <Link href="/viet-nam">Giới thiệu Việt Nam</Link>
           <Link href="/cau-chuyen">
             Câu chuyện của chúng tôi <ArrowUpRight size={14} />
           </Link>
