@@ -592,6 +592,72 @@ label {
   margin-top: 23px;
   min-height: 22px;
 }
+.durian-band {
+  display: grid;
+  grid-template-columns: 1.05fr 0.95fr;
+  gap: 0;
+  padding-block: 24px 30px;
+}
+.durian-copy {
+  padding: 42px 44px;
+  background: #f5efe1;
+  border-radius: 9px 0 0 9px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+}
+.durian-copy h2 {
+  font-size: 34px;
+}
+.durian-copy p {
+  font-size: 13px;
+  color: #5c6352;
+  max-width: 460px;
+}
+.durian-facts {
+  list-style: none;
+  padding: 0;
+  margin: 16px 0 22px;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+  width: 100%;
+}
+.durian-facts li {
+  background: rgba(255, 255, 255, 0.72);
+  border: 1px solid rgba(58, 79, 49, 0.14);
+  border-radius: 7px;
+  padding: 10px 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+.durian-facts strong {
+  font-size: 11px;
+  color: var(--green);
+}
+.durian-facts span {
+  font-size: 11px;
+  color: #5c6352;
+  line-height: 1.4;
+}
+.durian-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 18px;
+}
+.durian-image {
+  position: relative;
+  min-height: 390px;
+  overflow: hidden;
+  border-radius: 0 9px 9px 0;
+}
+.durian-image img {
+  object-fit: cover;
+  object-position: 50% 45%;
+}
 .story-band {
   display: grid;
   grid-template-columns: 1fr 1fr;
@@ -1049,6 +1115,38 @@ footer {
 .prose p {
   color: var(--muted);
 }
+.prose-durian {
+  margin-top: 40px;
+  padding-top: 28px;
+  border-top: 1px solid rgba(58, 79, 49, 0.15);
+  scroll-margin-top: 90px;
+}
+.prose-durian h3 {
+  font-size: 20px;
+  margin-top: 22px;
+  margin-bottom: 8px;
+}
+.durian-varieties {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+  margin: 18px 0 24px;
+}
+.durian-variety-card {
+  background: #f5efe1;
+  border: 1px solid rgba(58, 79, 49, 0.14);
+  border-radius: 9px;
+  padding: 18px 20px;
+}
+.durian-variety-card h4 {
+  font-size: 16px;
+  margin: 0 0 6px;
+  color: var(--green);
+}
+.durian-variety-card p {
+  font-size: 13px;
+  margin: 0 0 12px;
+}
 .skip-link {
   position: fixed;
   top: -100px;
@@ -1302,6 +1400,29 @@ footer {
   .catalog-foot {
     flex-direction: column;
     gap: 5px;
+  }
+  .durian-band {
+    grid-template-columns: 1fr;
+    padding-block: 15px 25px;
+  }
+  .durian-copy {
+    padding: 30px 26px;
+    border-radius: 0 0 9px 9px;
+    order: 2;
+  }
+  .durian-copy h2 {
+    font-size: 30px;
+  }
+  .durian-facts {
+    grid-template-columns: 1fr;
+  }
+  .durian-image {
+    min-height: 260px;
+    border-radius: 9px 9px 0 0;
+    order: 1;
+  }
+  .durian-varieties {
+    grid-template-columns: 1fr;
   }
   .story-band {
     grid-template-columns: 1fr;

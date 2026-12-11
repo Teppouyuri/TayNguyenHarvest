@@ -79,6 +79,51 @@ export default async function Home() {
         </div>
       </div>
       <Catalog products={products} />
+      <section className="durian-band section-wrap" aria-labelledby="durian-spotlight-heading">
+        <div className="durian-copy">
+          <span className="section-kicker">Đặc sản cao nguyên</span>
+          <h2 id="durian-spotlight-heading">
+            Cây sầu riêng Tây Nguyên,
+            <br />
+            ngọt đậm từ đất đỏ bazan.
+          </h2>
+          <p>
+            Sinh trưởng trên tầng đất đỏ bazan tơi xốp ở độ cao 400–800 m, cây sầu riêng Tây
+            Nguyên hấp thụ nắng gió cao nguyên và chênh lệch nhiệt độ ngày–đêm rõ rệt để tạo nên
+            những múi cơm vàng ráo, béo bùi và thơm nồng đặc trưng.
+          </p>
+          <ul className="durian-facts">
+            <li>
+              <strong>Vùng trồng tiêu biểu</strong>
+              <span>Krông Pắk, Cư M’gar (Đắk Lắk) &amp; Lâm Đồng</span>
+            </li>
+            <li>
+              <strong>Mùa thu hoạch chính</strong>
+              <span>Tháng 7 – Tháng 10 hằng năm</span>
+            </li>
+            <li>
+              <strong>Giống nổi bật</strong>
+              <span>Ri6 cơm vàng đậm · Dona múi dày ngọt thanh</span>
+            </li>
+          </ul>
+          <div className="durian-actions">
+            <Link href="/cau-chuyen#sau-rieng-tay-nguyen" className="button">
+              Đọc thêm về cây sầu riêng <ArrowUpRight size={18} />
+            </Link>
+            <Link href="/san-pham/sau-rieng-ri6" className="text-link">
+              Xem sầu riêng Ri6 <ArrowUpRight size={16} />
+            </Link>
+          </div>
+        </div>
+        <div className="durian-image">
+          <Image
+            src="/images/durian-dona.jpg"
+            alt="Trái sầu riêng Tây Nguyên — ảnh minh họa"
+            fill
+            sizes="(max-width: 700px) 100vw, 45vw"
+          />
+        </div>
+      </section>
       <section className="story-band section-wrap">
         <div className="story-image">
           <Image
